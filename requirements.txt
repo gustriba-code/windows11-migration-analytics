@@ -1,31 +1,12 @@
-﻿# 🖥️ Windows 11 25H2 Migration Analytics
-
-[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791.svg)](https://www.postgresql.org/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-
-Sistema de orquestación y monitoreo para migración de 6,500 equipos HP EliteBook 840 a Windows 11 25H2.
-
----
-
-## **Paso 3: Crear requirements.txt**
-
-`powershell
-@"
-pandas==2.1.0
+﻿pandas==2.0.3
 numpy==1.24.3
 scikit-learn==1.3.0
 xgboost==1.7.6
-lightgbm==4.1.0
+lightgbm==4.0.0
 prophet==1.1.5
-sqlalchemy==2.0.19
-psycopg2-binary==2.9.7
-fastapi==0.100.0
-uvicorn==0.23.1
-pydantic==2.1.0
 joblib==1.3.2
-mlflow==2.5.0
-shap==0.42.1
 matplotlib==3.7.2
 seaborn==0.12.2
 jupyter==1.0.0
+sqlalchemy==2.0.19
+psycopg2-binary==2.9.7
