@@ -1,0 +1,40 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+.env
+.venv
+
+# Data (no subir datos reales de usuarios)
+data/raw/*.csv
+data/processed/*.csv
+data/inventory/*.csv
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/inventory/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+*.pem
+*.key
+secrets/
+config.local.yaml
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
